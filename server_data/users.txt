@@ -1,0 +1,5 @@
+admin|123456|管理员
+tom|123456|Tom
+lucy|123456|Lucy
+jack|123456|Jack
+lucky|123456|lucky
